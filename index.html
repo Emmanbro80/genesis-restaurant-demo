@@ -1,0 +1,1416 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Genesis Restaurant - Authentic Nigerian Cuisine GRA Port Harcourt</title>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-[#faf6f2] text-[#1c110c] min-h-screen flex flex-col justify-between selection:bg-[#e35d21] selection:text-white">
+
+    <!-- HEADER NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white border-b border-orange-500/10 text-white shadow-xl transition-all duration-300 font-sans" id="genesis-header">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        
+        <!-- Brand logo & text -->
+        <div class="cursor-pointer">
+          <div class="w-50 height-20">
+          <img class="h-15 width-35" src="./src/assets/images/gen.webp" alt=""/>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Link pills -->
+        <nav class="hidden md:flex items-center gap-1.5 bg-[#20130c]/40 border border-orange-500/5 px-2.5 py-1.5 rounded-full backdrop-blur">
+          <button id="nav-btn-home" class="nav-tab-btn px-4 py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer bg-[#e35d21] text-white shadow-md shadow-orange-500/10">
+            Home
+          </button>
+          <button id="nav-btn-menu" class="nav-tab-btn px-4 py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer text-amber-100/80 hover:text-white hover:bg-white/5">
+            Menu
+          </button>
+          <button id="nav-btn-catering" class="nav-tab-btn px-4 py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer text-amber-100/80 hover:text-white hover:bg-white/5">
+            Catering
+          </button>
+          <button id="nav-btn-reservation" class="nav-tab-btn px-4 py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer text-amber-100/80 hover:text-white hover:bg-white/5">
+            Reservation
+          </button>
+          <button id="nav-btn-contact" class="nav-tab-btn px-4 py-1.5 rounded-full text-xs font-bold transition-all duration-200 cursor-pointer text-amber-100/80 hover:text-white hover:bg-white/5">
+            Contact
+          </button>
+        </nav>
+
+        <!-- Desktop Action Buttons -->
+        <div class="hidden md:flex items-center gap-3">
+          <!-- Cart Button -->
+          <button id="cart-trigger-desktop" class="relative p-2.5 rounded-xl bg-orange-500/10 border border-orange-500/20 text-orange-400 hover:bg-orange-500/25 transition cursor-pointer mr-1 hidden">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span id="cart-badge-desktop" class="absolute -top-1 -right-1 w-4.5 h-4.5 bg-red-600 text-white font-mono text-[9px] font-black rounded-full flex items-center justify-center animate-pulse">
+              0
+            </span>
+          </button>
+
+          <button id="wa-header-btn" class="bg-[#25D366] hover:bg-[#20ba5a] text-white text-[11px] font-black uppercase tracking-wider px-5 py-2.5 rounded-full transition duration-150 flex items-center gap-1.5 cursor-pointer shadow-md shadow-green-900/20">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm11.954-2.038c1.776-.001 3.51-.476 5.02-1.376l.36-.214 3.73.977-.994-3.638.235-.374c.983-1.566 1.502-3.38 1.501-5.243.002-5.545-4.52-10.054-10.083-10.054-2.695 0-5.228 1.05-7.136 2.961-1.908 1.911-2.955 4.448-2.953 7.146-.002 5.546 4.52 10.055 10.081 10.055zm5.534-7.572c-.303-.15-.1.79-.1.79l-1.79-1.07-.44-.35c-.32-.26-.1.68-.1.68l-1.34-1.12c-.22-.18-.32-.42-.32-.42s.37-.43.51-.62c.15-.2.19-.43.09-.64l-.99-2.39c-.19-.46-.58-.38-.8-.38-.21 0-.45.02-.69.02-.24 0-.63.09-.96.45-.33.36-1.25 1.22-1.25 2.98s1.28 3.46 1.46 3.7c.18.24 2.52 3.85 6.1 5.39.85.37 1.52.59 2.04.75.86.27 1.64.23 2.26.14.69-.1 1.43-.58 1.63-1.12.2-.54.2-1 .14-1.12-.06-.11-.22-.18-.53-.33z"/>
+            </svg>
+            <span>Order on WhatsApp</span>
+          </button>
+
+          <button id="view-menu-header-btn" class="bg-[#e35d21] hover:bg-[#c94d18] text-white text-[11px] font-black uppercase tracking-wider px-5 py-2.5 rounded-full transition duration-150 cursor-pointer shadow-md shadow-orange-950/20">
+            View Menu
+          </button>
+        </div>
+
+        <!-- Mobile menu trigger -->
+        <div class="flex md:hidden items-center gap-3">
+          <!-- Cart Mobile -->
+          <button id="cart-trigger-mobile" class="relative p-2 rounded-xl bg-orange-500/10 text-orange-400 hidden">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span id="cart-badge-mobile" class="absolute -top-1 -right-1 w-4 h-4 bg-red-600 text-white font-mono text-[8px] rounded-full flex items-center justify-center">
+              0
+            </span>
+          </button>
+
+          <button id="mobile-menu-toggle" class="p-2.5 rounded-xl bg-white/5 border border-white/10 text-amber-100 hover:text-white hover:bg-white/10 transition cursor-pointer" aria-label="Toggle Menu">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer Menu -->
+      <div id="mobile-drawer" class="hidden md:hidden border-t border-orange-500/10 bg-[#190d06] text-white flex flex-col p-4 gap-2 shadow-inner animate-fade-in">
+        <button id="mob-btn-home" class="nav-tab-btn-mob w-full text-left px-4 py-3 rounded-xl text-xs font-bold transition-all bg-[#e35d21] text-white">
+          Home
+        </button>
+        <button id="mob-btn-menu" class="nav-tab-btn-mob w-full text-left px-4 py-3 rounded-xl text-xs font-bold transition-all text-amber-100/90 hover:text-white hover:bg-white/5">
+          Menu
+        </button>
+        <button id="mob-btn-catering" class="nav-tab-btn-mob w-full text-left px-4 py-3 rounded-xl text-xs font-bold transition-all text-amber-100/90 hover:text-white hover:bg-white/5">
+          Catering
+        </button>
+        <button id="mob-btn-reservation" class="nav-tab-btn-mob w-full text-left px-4 py-3 rounded-xl text-xs font-bold transition-all text-amber-100/90 hover:text-white hover:bg-white/5">
+          Reservation
+        </button>
+        <button id="mob-btn-contact" class="nav-tab-btn-mob w-full text-left px-4 py-3 rounded-xl text-xs font-bold transition-all text-amber-100/90 hover:text-white hover:bg-white/5">
+          Contact
+        </button>
+
+        <div class="border-t border-white/5 pt-4 mt-2 flex flex-col gap-2">
+          <button id="wa-mob-btn" class="w-full bg-[#25D366] text-white text-center font-bold py-3 rounded-full text-[11px] uppercase tracking-wider flex items-center justify-center gap-1.5 cursor-pointer">
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.717-1.456L0 24zm11.954-2.038c1.776-.001 3.51-.476 5.02-1.376l.36-.214 3.73.977-.994-3.638.235-.374c.983-1.566 1.502-3.38 1.501-5.243.002-5.545-4.52-10.054-10.083-10.054-2.695 0-5.228 1.05-7.136 2.961-1.908 1.911-2.955 4.448-2.953 7.146-.002 5.546 4.52 10.055 10.081 10.055zm5.534-7.572c-.303-.15-.1.79-.1.79l-1.79-1.07-.44-.35c-.32-.26-.1.68-.1.68l-1.34-1.12c-.22-.18-.32-.42-.32-.42s.37-.43.51-.62c.15-.2.19-.43.09-.64l-.99-2.39c-.19-.46-.58-.38-.8-.38-.21 0-.45.02-.69.02-.24 0-.63.09-.96.45-.33.36-1.25 1.22-1.25 2.98s1.28 3.46 1.46 3.7c.18.24 2.52 3.85 6.1 5.39.85.37 1.52.59 2.04.75.86.27 1.64.23 2.26.14.69-.1 1.43-.58 1.63-1.12.2-.54.2-1 .14-1.12-.06-.11-.22-.18-.53-.33z"/>
+            </svg>
+            <span>Order on WhatsApp</span>
+          </button>
+          
+          <button id="view-menu-mob-btn" class="w-full bg-[#e35d21] text-white text-center font-bold py-3 rounded-full text-[11px] uppercase tracking-wider cursor-pointer">
+            View Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN VIEWPORT CONTAINER -->
+    <main class="flex-grow">
+
+      <!-- ==================================== -->
+      <!-- TAB 1: HOME PAGE                     -->
+      <!-- ==================================== -->
+      <section id="tab-home-view" class="tab-view block">
+        
+        <!-- Hero Section -->
+        <div class="relative overflow-hidden bg-[#140a05] text-white py-20 lg:py-28 font-sans">
+          <div class="absolute inset-0 bg-radial-at-t from-[#e35d21]/15 via-transparent to-transparent pointer-events-none"></div>
+          
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative">
+            <div class="lg:col-span-6 space-y-6 text-left animate-fade-in">
+              <span class="text-[10px] uppercase font-mono bg-red-500/10 text-red-400 border border-red-500/20 px-2.5 py-0.5 rounded font-bold tracking-widest inline-block">
+                FINE DINING IN PORT HARCOURT
+              </span>
+              <h2 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight leading-tight text-white">
+                Experience the <br />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#e35d21] to-amber-400">Authentic Taste</span> <br />
+                of Nigeria
+              </h2>
+              <p class="text-xs sm:text-sm text-amber-100/60 leading-relaxed max-w-md font-sans">
+                Serving legendary smoky Jollof rice, gourmet native soups, spicy peppered delicacies, and handcrafted mocktails. Crafted from fresh local ingredients in the heart of GRA, Port Harcourt.
+              </p>
+              
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <button id="hero-btn-menu" class="bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-black uppercase tracking-wider px-6 py-3.5 rounded-full shadow-lg shadow-orange-500/10 cursor-pointer">
+                  Explore Our Menu
+                </button>
+                <button id="hero-btn-table" class="bg-[#faf6f2] hover:bg-orange-100 text-[#1c110c] text-xs font-black uppercase tracking-wider px-6 py-3.5 rounded-full shadow cursor-pointer">
+                  Book a Table
+                </button>
+              </div>
+            </div>
+
+            <!-- Hero Image Frame -->
+            <div class="lg:col-span-6 relative flex justify-center lg:justify-end animate-fade-in">
+              <div class="w-80 h-80 sm:w-96 sm:h-96 rounded-full border-4 border-orange-500/10 relative overflow-hidden shadow-2xl">
+                <img src="/src/assets/images/genesis_hero_banner_1783071697798.jpg" class="w-full h-full object-cover" alt="Genesis Fine Dining" referrerPolicy="no-referrer">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#140a05]/70 via-transparent to-transparent"></div>
+              </div>
+              <div class="absolute -bottom-4 left-4 bg-[#140a05]/95 border border-[#e35d21]/20 rounded-2xl p-4 shadow-2xl backdrop-blur flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-orange-500/10 flex items-center justify-center text-orange-500 font-mono font-bold text-lg border border-orange-500/20">
+                  ★
+                </div>
+                <div>
+                  <span class="block text-[10px] uppercase font-mono tracking-wider text-orange-500 font-black">Elite Kitchen</span>
+                  <span class="block text-xs font-serif font-bold text-white">#1 Rated in GRA PH</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Limited Time Deals Slider section -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+          <div class="text-center space-y-1">
+            <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">TODAY'S SPECIALS</span>
+            <h3 class="text-2xl sm:text-3xl font-serif font-black text-red-950">Limited-Time Combo Deals</h3>
+            <p class="text-xs text-amber-950/60 max-w-sm mx-auto">Get incredible discounts on our signature group sharing bundles. Available for order today!</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="deals-grid-container">
+            <!-- Dynamic deals will be injected here by main.tsx -->
+          </div>
+        </div>
+
+        <!-- Our Core Signature Features -->
+        <div class="bg-[#faf6f2] border-y border-[#e35d21]/10 py-16">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+            <div class="text-center space-y-1">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">UNCOMPROMISING STANDARDS</span>
+              <h3 class="text-2xl sm:text-3xl font-serif font-black text-[#1c110c]">Why Patronize Genesis?</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl shadow-sm text-center space-y-3 hover:shadow-md transition">
+                <span class="text-3xl">🔥</span>
+                <h4 class="text-sm font-bold text-[#1c110c] uppercase font-mono tracking-wider">Smoky Jollof Mastery</h4>
+                <p class="text-xs text-amber-950/60 leading-relaxed font-sans">
+                  Slow cooked in seasoned firewood pots to yield that iconic deep party smoky aroma PH loves.
+                </p>
+              </div>
+
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl shadow-sm text-center space-y-3 hover:shadow-md transition">
+                <span class="text-3xl">🌶️</span>
+                <h4 class="text-sm font-bold text-[#1c110c] uppercase font-mono tracking-wider">GRA Spicy Relish</h4>
+                <p class="text-xs text-amber-950/60 leading-relaxed font-sans">
+                  Our peppered chicken and gizdodo use organic local habaneros for authentic, intense heat.
+                </p>
+              </div>
+
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl shadow-sm text-center space-y-3 hover:shadow-md transition">
+                <span class="text-3xl">🥟</span>
+                <h4 class="text-sm font-bold text-[#1c110c] uppercase font-mono tracking-wider">Flaky Butter Pastries</h4>
+                <p class="text-xs text-amber-950/60 leading-relaxed font-sans">
+                  Melt-in-mouth shortcrust baked fresh every morning, packed to the brim with minced beef and spices.
+                </p>
+              </div>
+
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl shadow-sm text-center space-y-3 hover:shadow-md transition">
+                <span class="text-3xl">🍹</span>
+                <h4 class="text-sm font-bold text-[#1c110c] uppercase font-mono tracking-wider">Crimson Chapman Mix</h4>
+                <p class="text-xs text-amber-950/60 leading-relaxed font-sans">
+                  Authentic Angostura bitters and chilled mixers combined to craft the best cooling mocktail.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Products Showcase Gallery -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-orange-100 pb-5">
+            <div class="space-y-1 text-center sm:text-left">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">FEATURED DELICACIES</span>
+              <h3 class="text-2xl font-serif font-black text-red-950">Patron Favorites</h3>
+            </div>
+            <button id="featured-explore-all-btn" class="bg-white border border-[#e35d21]/15 hover:bg-orange-50 text-[#e35d21] text-xs font-bold px-5 py-2 rounded-full shadow-sm transition cursor-pointer">
+              Explore Entire Menu
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="featured-grid-container">
+            <!-- Dynamic featured items will be injected here by main.tsx -->
+          </div>
+        </div>
+
+        <!-- Interactive Testimonials Section -->
+        <div class="bg-[#faf6f2] border-t border-[#e35d21]/10 py-16 overflow-hidden">
+          <div class="max-w-4xl mx-auto px-4 space-y-8 relative">
+            <div class="text-center space-y-1">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">PATRON FEEDBACK</span>
+              <h3 class="text-2xl sm:text-3xl font-serif font-black text-[#1c110c]">What Our Guests Say</h3>
+            </div>
+
+            <!-- Slidable Card -->
+            <div class="bg-white border border-[#e35d21]/5 p-8 rounded-3xl shadow-sm space-y-6 text-center max-w-2xl mx-auto relative min-h-[220px] flex flex-col justify-between" id="testimonial-card">
+              <p class="text-xs sm:text-sm text-amber-950/80 leading-relaxed font-sans italic" id="testimonial-text">
+                "The Jollof rice at Genesis is absolutely divine! I've been coming here for 3 years and it never disappoints. Best restaurant in GRA, Port Harcourt!"
+              </p>
+              
+              <div class="flex flex-col items-center gap-2 pt-4">
+                <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-orange-500/10">
+                  <img id="testimonial-avatar" src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&q=80&w=150" class="w-full h-full object-cover" alt="Chioma Adeyemi" referrerPolicy="no-referrer">
+                </div>
+                <div>
+                  <h4 class="text-xs font-bold text-red-950" id="testimonial-name">Chioma Adeyemi</h4>
+                  <span class="text-[9px] font-mono text-amber-950/40" id="testimonial-date">June 2026</span>
+                </div>
+                <div class="flex text-amber-500 gap-0.5" id="testimonial-stars">
+                  ★★★★★
+                </div>
+              </div>
+            </div>
+
+            <!-- Selector Dots -->
+            <div class="flex items-center justify-center gap-2" id="testimonial-dots-container">
+              <!-- Instantiated by main.tsx -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Catering CTA Banner -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <div class="bg-[#1c110c] text-white p-8 md:p-12 rounded-3xl shadow-2xl border border-white/5 relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-[#e35d21]/15 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="space-y-4 max-w-xl text-left">
+              <span class="text-[10px] uppercase font-mono bg-orange-600/10 text-orange-400 border border-orange-600/20 px-2.5 py-0.5 rounded font-bold tracking-widest inline-block">
+                CATERING SPECIALISTS
+              </span>
+              <h3 class="text-2xl sm:text-3xl font-serif font-black leading-tight text-white">
+                Planning a Wedding, Birthday Party, or Corporate Gathering?
+              </h3>
+              <p class="text-xs text-amber-100/50 leading-relaxed font-sans">
+                We design fully customizable menus, bring professional chaffing buffet setups, provide uniform servers, and manage cleanup. Let's make your event memorable.
+              </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4 shrink-0">
+              <button id="home-catering-cta-btn" class="bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-black uppercase tracking-wider px-6 py-3.5 rounded-full shadow-lg shadow-orange-500/10 cursor-pointer">
+                Explore Catering Packages
+              </button>
+              <button id="home-catering-wa-btn" class="bg-white/5 hover:bg-white/10 text-white text-xs font-bold px-6 py-3.5 rounded-full border border-white/10 flex items-center gap-1.5 cursor-pointer">
+                <i data-lucide="message-circle" class="w-4 h-4 text-green-400"></i>
+                <span>Chat with Coordinator</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+
+      <!-- ==================================== -->
+      <!-- TAB 2: MENU PAGE                     -->
+      <!-- ==================================== -->
+      <section id="tab-menu-view" class="tab-view hidden">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12 animate-fade-in">
+          
+          <div class="text-center space-y-2">
+            <span class="text-[10px] uppercase font-mono bg-[#e35d21]/10 text-[#e35d21] border border-[#e35d21]/25 px-2.5 py-0.5 rounded font-bold tracking-widest inline-block">
+              OUR FRESH KITCHEN
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-black text-[#1c110c]">
+              Explore Our Authentic Menu
+            </h2>
+            <p class="text-xs sm:text-sm text-amber-900/60 max-w-sm mx-auto">
+              Every dish is crafted in-house daily. Pick from rice dishes, grilled chicken, fresh snacks, and traditional mocktails.
+            </p>
+          </div>
+
+          <!-- Controls panel (Category pills + search field) -->
+          <div class="flex flex-col md:flex-row items-center justify-between gap-6 border-b border-orange-100 pb-6">
+            
+            <!-- Category Pills -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5" id="category-pills-container">
+              <!-- Instantiated dynamically -->
+            </div>
+
+            <!-- Search field -->
+            <div class="relative w-full md:max-w-xs">
+              <input 
+                type="text" 
+                id="menu-search-input"
+                placeholder="Search our kitchen..." 
+                class="w-full bg-white border border-[#e35d21]/15 rounded-full px-5 py-2.5 pl-10 text-xs text-[#1c110c] outline-none focus:border-[#e35d21] transition shadow-sm"
+              />
+              <i data-lucide="search" class="w-4 h-4 text-[#e35d21]/40 absolute left-4 top-1/2 -translate-y-1/2"></i>
+            </div>
+          </div>
+
+          <!-- MENU CARDS GRID -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8" id="menu-items-grid">
+            <!-- Dynamically injected by main.tsx -->
+          </div>
+
+          <!-- Empty state -->
+          <div id="menu-empty-state" class="hidden text-center py-20 bg-white border border-orange-100 rounded-2xl">
+            <span class="text-3xl">🍽️</span>
+            <p class="text-sm font-bold text-red-950 mt-2">No items found</p>
+            <p class="text-xs text-amber-950/60 mt-1">We couldn't find matches. Try typing a different dish!</p>
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- ==================================== -->
+      <!-- TAB 3: CATERING PAGE                 -->
+      <!-- ==================================== -->
+      <section id="tab-catering-view" class="tab-view hidden">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16 animate-fade-in">
+          
+          <!-- Intro Title -->
+          <div class="text-center space-y-2">
+            <span class="text-[10px] uppercase font-mono bg-[#e35d21]/10 text-[#e35d21] border border-[#e35d21]/25 px-2.5 py-0.5 rounded font-bold tracking-widest inline-block">
+              CATERING &amp; EVENTS
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-black text-[#1c110c] leading-tight max-w-xl mx-auto">
+              We Feed Your Crowd, <br /> You Enjoy the Moment
+            </h2>
+            <p class="text-xs sm:text-sm text-amber-900/60 max-w-md mx-auto mt-2">
+              From intimate birthday dinners to 500-person corporate galas - Genesis Restaurant brings authentic Nigerian flavors to every event.
+            </p>
+
+            <div class="flex items-center justify-center gap-4 pt-4">
+              <button id="catering-quote-btn" class="bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-bold px-6 py-3 rounded-full shadow cursor-pointer">
+                Request a Quote
+              </button>
+              <button id="catering-wa-chat-btn" class="bg-[#25D366] hover:bg-[#20ba5a] text-white text-xs font-bold px-6 py-3 rounded-full flex items-center gap-1.5 shadow cursor-pointer">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Chat on WhatsApp</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stat Counters -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center border-t border-b border-[#e35d21]/15 py-8">
+            <div class="space-y-1">
+              <span class="text-3xl font-mono font-black text-[#e35d21]">500+</span>
+              <p class="text-xs text-amber-950/60 font-bold uppercase tracking-wider">Events Catered</p>
+            </div>
+            <div class="space-y-1 border-y md:border-y-0 md:border-x border-[#e35d21]/15 py-4 md:py-0">
+              <span class="text-3xl font-mono font-black text-[#e35d21]">10,000+</span>
+              <p class="text-xs text-amber-950/60 font-bold uppercase tracking-wider">Guests Fed</p>
+            </div>
+            <div class="space-y-1">
+              <span class="text-3xl font-mono font-black text-[#e35d21]">100%</span>
+              <p class="text-xs text-amber-950/60 font-bold uppercase tracking-wider">Satisfaction Rate</p>
+            </div>
+          </div>
+
+          <!-- Events We Specialize In -->
+          <section class="space-y-6">
+            <div class="text-center">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">WHAT WE COVER</span>
+              <h3 class="text-xl sm:text-2xl font-serif font-black text-[#1c110c] mt-1">Events We Specialize In</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl hover:shadow-lg transition-all">
+                <h4 class="text-base font-bold text-[#1c110c] font-serif mb-2">Birthday Parties</h4>
+                <p class="text-xs text-amber-950/70 leading-relaxed font-sans">Make every birthday unforgettable with our specially curated menus - from birthday cakes to full buffet spreads.</p>
+              </div>
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl hover:shadow-lg transition-all">
+                <h4 class="text-base font-bold text-[#1c110c] font-serif mb-2">Corporate Events</h4>
+                <p class="text-xs text-amber-950/70 leading-relaxed font-sans">Impress your clients and team with professionally catered lunches, seminars, board meetings, and company celebrations.</p>
+              </div>
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl hover:shadow-lg transition-all">
+                <h4 class="text-base font-bold text-[#1c110c] font-serif mb-2">Bulk Orders</h4>
+                <p class="text-xs text-amber-950/70 leading-relaxed font-sans">Feeding a large group? We handle bulk orders for churches, NGOs, schools, and community gatherings with ease.</p>
+              </div>
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl hover:shadow-lg transition-all">
+                <h4 class="text-base font-bold text-[#1c110c] font-serif mb-2">Weddings &amp; Engagements</h4>
+                <p class="text-xs text-amber-950/70 leading-relaxed font-sans">Your love story deserves the best food. Let us craft an exquisite dining experience for your wedding day or traditional ceremony.</p>
+              </div>
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl hover:shadow-lg transition-all">
+                <h4 class="text-base font-bold text-[#1c110c] font-serif mb-2">Graduations</h4>
+                <p class="text-xs text-amber-950/70 leading-relaxed font-sans">Celebrate academic achievements with a feast! Our graduation packages cover everything from finger food to full course meals.</p>
+              </div>
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl hover:shadow-lg transition-all">
+                <h4 class="text-base font-bold text-[#1c110c] font-serif mb-2">Private Dinners</h4>
+                <p class="text-xs text-amber-950/70 leading-relaxed font-sans">Elevate your private gathering with a bespoke dining experience, complete with professional service and custom menus.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Event Highlights Gallery -->
+          <section class="space-y-6">
+            <div class="text-center">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">OUR WORK</span>
+              <h3 class="text-xl sm:text-2xl font-serif font-black text-[#1c110c] mt-1">Event Highlights</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+              <div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm">
+                <img src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" alt="Corporate Buffet Setup" referrerPolicy="no-referrer" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#140a05]/90 via-transparent to-transparent pointer-events-none"></div>
+                <span class="absolute bottom-4 left-4 text-xs font-bold text-white tracking-wide">Corporate Buffet Setup</span>
+              </div>
+
+              <div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" alt="Birthday Party Spread" referrerPolicy="no-referrer" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#140a05]/90 via-transparent to-transparent pointer-events-none"></div>
+                <span class="absolute bottom-4 left-4 text-xs font-bold text-white tracking-wide">Birthday Party Spread</span>
+              </div>
+
+              <div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" alt="Wedding Reception" referrerPolicy="no-referrer" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#140a05]/90 via-transparent to-transparent pointer-events-none"></div>
+                <span class="absolute bottom-4 left-4 text-xs font-bold text-white tracking-wide">Wedding Reception</span>
+              </div>
+
+              <div class="relative h-64 rounded-2xl overflow-hidden group shadow-sm">
+                <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover transform group-hover:scale-105 transition duration-500" alt="Outdoor Corporate Event" referrerPolicy="no-referrer" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#140a05]/90 via-transparent to-transparent pointer-events-none"></div>
+                <span class="absolute bottom-4 left-4 text-xs font-bold text-white tracking-wide">Outdoor Corporate Event</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Catering Packages Pricing List -->
+          <section class="space-y-6">
+            <div class="text-center">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">PRICING</span>
+              <h3 class="text-xl sm:text-2xl font-serif font-black text-[#1c110c] mt-1">Catering Packages</h3>
+              <p class="text-xs text-amber-900/60 max-w-sm mx-auto">All packages are customizable. Final price depends on menu selection, location, and guest count.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              
+              <!-- Starter Pack -->
+              <div class="bg-white border border-[#e35d21]/5 p-8 rounded-3xl space-y-6 flex flex-col justify-between hover:shadow-xl transition-all">
+                <div class="space-y-4">
+                  <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-orange-600 bg-orange-50 px-3 py-1 rounded">Starter Pack</span>
+                  <div>
+                    <span class="text-xs text-amber-900/50 block">From</span>
+                    <span class="text-3xl font-mono font-black text-red-950">₦150,000</span>
+                  </div>
+                  <p class="text-xs text-amber-950/60 font-sans leading-relaxed">Perfect for simple housewarmings or intimate small birthdays.</p>
+                  
+                  <ul class="space-y-2.5 pt-2 text-xs text-amber-950">
+                    <li class="flex items-center gap-2">✔ 2 rice dishes of choice</li>
+                    <li class="flex items-center gap-2">✔ 1 protein option</li>
+                    <li class="flex items-center gap-2">✔ Sides &amp; condiments</li>
+                    <li class="flex items-center gap-2">✔ Soft drinks included</li>
+                    <li class="flex items-center gap-2">✔ Disposable serveware</li>
+                    <li class="flex items-center gap-2">✔ Delivery within GRA</li>
+                  </ul>
+                </div>
+                <button class="quote-pckg-btn w-full bg-[#faf6f2] hover:bg-[#e35d21] hover:text-white text-[#e35d21] text-xs font-bold py-3.5 rounded-xl transition cursor-pointer text-center" data-package="Starter Pack">
+                  Get a Quote
+                </button>
+              </div>
+
+              <!-- Classic Buffet -->
+              <div class="bg-white border-2 border-[#e35d21] p-8 rounded-3xl space-y-6 flex flex-col justify-between shadow-xl relative transform scale-102">
+                <span class="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2 bg-[#e35d21] text-white text-[8px] font-mono uppercase font-bold tracking-widest px-3 py-1 rounded-full">Most Popular</span>
+                
+                <div class="space-y-4">
+                  <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-[#e35d21] bg-[#e35d21]/5 px-3 py-1 rounded">Classic Buffet</span>
+                  <div>
+                    <span class="text-xs text-amber-900/50 block">From</span>
+                    <span class="text-3xl font-mono font-black text-[#e35d21]">₦380,000</span>
+                    <span class="text-xs text-amber-900/50 block mt-1">50 - 150 guests</span>
+                  </div>
+                  <p class="text-xs text-amber-950/60 font-sans leading-relaxed">Perfect for standard weddings, graduations, and corporate dinners.</p>
+                  
+                  <ul class="space-y-2.5 pt-2 text-xs text-[#1c110c]">
+                    <li class="flex items-center gap-2 font-bold text-orange-600">✔ 3 Rice/Swallow options</li>
+                    <li class="flex items-center gap-2">✔ 2 protein choices</li>
+                    <li class="flex items-center gap-2">✔ Soups &amp; stews</li>
+                    <li class="flex items-center gap-2">✔ Assorted drinks &amp; water</li>
+                    <li class="flex items-center gap-2">✔ Professional serving staff</li>
+                    <li class="flex items-center gap-2">✔ Chafing dishes &amp; equipment</li>
+                    <li class="flex items-center gap-2">✔ Delivery &amp; setup included</li>
+                  </ul>
+                </div>
+                <button class="quote-pckg-btn w-full bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-bold py-3.5 rounded-xl transition cursor-pointer text-center" data-package="Classic Buffet">
+                  Get a Quote
+                </button>
+              </div>
+
+              <!-- Premium Custom -->
+              <div class="bg-white border border-[#e35d21]/5 p-8 rounded-3xl space-y-6 flex flex-col justify-between hover:shadow-xl transition-all">
+                <div class="space-y-4">
+                  <span class="text-[9px] font-mono font-bold uppercase tracking-widest text-orange-600 bg-orange-50 px-3 py-1 rounded">Premium Event</span>
+                  <div>
+                    <span class="text-xs text-amber-900/50 block">Size</span>
+                    <span class="text-3xl font-serif font-black text-red-950">Custom Quote</span>
+                    <span class="text-xs text-amber-900/50 block mt-1">150+ guests</span>
+                  </div>
+                  <p class="text-xs text-amber-950/60 font-sans leading-relaxed">Bespoke catering solution with fine-dining elements and live chef counters.</p>
+                  
+                  <ul class="space-y-2.5 pt-2 text-xs text-amber-950">
+                    <li class="flex items-center gap-2">✔ Full custom menu design</li>
+                    <li class="flex items-center gap-2">✔ Multiple cuisine stations</li>
+                    <li class="flex items-center gap-2">✔ Dedicated event coordinator</li>
+                    <li class="flex items-center gap-2">✔ Full service staff team</li>
+                    <li class="flex items-center gap-2">✔ Premium tableware &amp; décor</li>
+                    <li class="flex items-center gap-2">✔ Live cooking station option</li>
+                    <li class="flex items-center gap-2">✔ Venue setup &amp; cleanup</li>
+                  </ul>
+                </div>
+                <button class="quote-pckg-btn w-full bg-[#faf6f2] hover:bg-[#e35d21] hover:text-white text-[#e35d21] text-xs font-bold py-3.5 rounded-xl transition cursor-pointer text-center" data-package="Premium Event">
+                  Get a Quote
+                </button>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- Catering Inquiry Form Box -->
+          <section id="catering-form-box" class="bg-[#1c110c] text-white p-8 md:p-12 rounded-3xl shadow-xl border border-white/5 space-y-8 relative">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-[#e35d21]/10 rounded-full blur-2xl pointer-events-none"></div>
+            
+            <div class="text-center space-y-2">
+              <span class="text-[10px] font-mono uppercase tracking-widest text-[#e35d21] font-bold">GET IN TOUCH</span>
+              <h3 class="text-2xl sm:text-3xl font-serif font-black text-white">Let's Plan Your Perfect Event</h3>
+              <p class="text-xs text-amber-100/50 max-w-sm mx-auto">Fill in the form to reach out to our catering coordinator. We will respond within 24 hours.</p>
+            </div>
+
+            <!-- Catering Form -->
+            <form id="catering-form" class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Full Name *</label>
+                  <input 
+                    type="text" 
+                    id="cat-form-name"
+                    required
+                    placeholder="Your full name"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-sans"
+                  />
+                </div>
+
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Phone Number *</label>
+                  <input 
+                    type="tel" 
+                    id="cat-form-phone"
+                    required
+                    placeholder="+234 000 000 0000"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-mono"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Email Address</label>
+                  <input 
+                    type="email" 
+                    id="cat-form-email"
+                    placeholder="your@email.com"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-sans"
+                  />
+                </div>
+
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Event Type</label>
+                  <select 
+                    id="cat-form-type"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-sans"
+                  >
+                    <option value="Birthday Party">Birthday Party</option>
+                    <option value="Corporate Luncheon">Corporate Luncheon</option>
+                    <option value="Wedding / Traditional marriage">Wedding Ceremony</option>
+                    <option value="Graduation Fest">Graduation Fest</option>
+                    <option value="Bulk food order">Bulk Order Portions</option>
+                    <option value="Private chef dinner">Private Dinner</option>
+                  </select>
+                </div>
+
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Event Date</label>
+                  <input 
+                    type="date" 
+                    id="cat-form-date"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-mono"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Number of Guests</label>
+                  <input 
+                    type="number" 
+                    id="cat-form-guests"
+                    placeholder="e.g. 100"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-sans"
+                  />
+                </div>
+
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Package Interest</label>
+                  <select 
+                    id="cat-form-package"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-sans"
+                  >
+                    <option value="Starter Pack">Starter Pack</option>
+                    <option value="Classic Buffet">Classic Buffet</option>
+                    <option value="Premium Event">Premium Custom Quote</option>
+                  </select>
+                </div>
+
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Event Location</label>
+                  <input 
+                    type="text" 
+                    id="cat-form-location"
+                    placeholder="Venue / Area (e.g. Trans Amadi, D-Line)"
+                    class="w-full bg-[#241711] border border-white/10 rounded-xl px-4 py-3.5 text-xs text-white outline-none focus:border-[#e35d21] font-sans"
+                  />
+                </div>
+              </div>
+
+              <div class="space-y-1">
+                <label class="text-[10px] font-mono text-amber-100/60 uppercase font-bold">Special Requests</label>
+                <textarea 
+                  rows="3"
+                  id="cat-form-requests"
+                  placeholder="Any dietary requirements, specific dishes, themes, or other requests..."
+                  class="w-full bg-[#241711] border border-white/10 rounded-xl p-4 text-xs text-white outline-none focus:border-[#e35d21] font-sans resize-none"
+                ></textarea>
+              </div>
+
+              <div class="text-center pt-2">
+                <button 
+                  type="submit"
+                  class="bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-bold uppercase tracking-wider px-10 py-4 rounded-full transition cursor-pointer"
+                >
+                  Send Catering Inquiry
+                </button>
+              </div>
+            </form>
+
+            <!-- Success view -->
+            <div id="catering-success-box" class="hidden text-center py-12 space-y-4">
+              <div class="w-16 h-16 bg-green-500/10 border border-green-500/20 text-green-400 rounded-full flex items-center justify-center mx-auto text-2xl animate-pulse">✓</div>
+              <h4 class="text-xl font-bold font-serif text-white">Inquiry Sent Successfully!</h4>
+              <p class="text-xs text-amber-100/50 max-w-sm mx-auto">We have dispatched your brief to our event coordinator. Alternatively, you can click on any WhatsApp chat button for instant callbacks!</p>
+              <button id="reset-cat-form-btn" class="text-xs font-bold text-orange-400 underline hover:text-[#e35d21] block mx-auto">Send another quote request</button>
+            </div>
+          </section>
+
+          <!-- FAQs Accordion Section -->
+          <section class="space-y-6 max-w-3xl mx-auto">
+            <div class="text-center">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">FAQ</span>
+              <h3 class="text-xl sm:text-2xl font-serif font-black text-[#1c110c] mt-1">Frequently Asked Questions</h3>
+            </div>
+
+            <div class="space-y-4 pt-4" id="faqs-accordion-container">
+              <!-- Instantiated dynamically -->
+            </div>
+          </section>
+
+          <!-- Ready to Book? CTA -->
+          <section class="bg-orange-50 border border-orange-100 p-8 rounded-3xl text-center space-y-4">
+            <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">Ready to Book?</span>
+            <h3 class="text-xl sm:text-2xl font-serif font-black text-red-950">Secure Your Catering Date</h3>
+            <p class="text-xs text-amber-950/60 max-w-sm mx-auto">Let's discuss delicious possibilities together. Tap below to chat instantly with us on WhatsApp.</p>
+            <button id="catering-bottom-wa-btn" class="bg-[#25D366] hover:bg-[#20ba5a] text-white font-extrabold text-xs px-6 py-3 rounded-full flex items-center justify-center gap-2 mx-auto shadow cursor-pointer">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Chat with Us on WhatsApp</span>
+            </button>
+          </section>
+
+        </div>
+      </section>
+
+
+      <!-- ==================================== -->
+      <!-- TAB 4: RESERVATION PAGE              -->
+      <!-- ==================================== -->
+      <section id="tab-reservation-view" class="tab-view hidden">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12 animate-fade-in">
+          
+          <div class="text-center space-y-2">
+            <span class="text-[10px] uppercase font-mono bg-[#e35d21]/10 text-[#e35d21] border border-[#e35d21]/25 px-2.5 py-0.5 rounded font-bold tracking-widest inline-block">
+              BOOK A TABLE
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-black text-[#1c110c]">
+              Reserve Your Table
+            </h2>
+            <p class="text-xs sm:text-sm text-amber-900/60 max-w-sm mx-auto">
+              Secure your spot at Genesis Restaurant for an unforgettable dining experience.
+            </p>
+          </div>
+
+          <!-- Highlight Pillars -->
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-xs font-bold text-[#1c110c]">
+            <div class="p-4 bg-white border border-[#e35d21]/5 rounded-xl space-y-1">
+              <span class="text-xl block">🍷</span>
+              <span class="block font-serif">Fine Dining</span>
+            </div>
+            <div class="p-4 bg-white border border-[#e35d21]/5 rounded-xl space-y-1">
+              <span class="text-xl block">📍</span>
+              <span class="block font-serif">GRA Location</span>
+            </div>
+            <div class="p-4 bg-white border border-[#e35d21]/5 rounded-xl space-y-1">
+              <span class="text-xl block">🕒</span>
+              <span class="block font-serif">Open Daily</span>
+            </div>
+            <div class="p-4 bg-white border border-[#e35d21]/5 rounded-xl space-y-1">
+              <span class="text-xl block">✓</span>
+              <span class="block font-serif">Free Reservation</span>
+            </div>
+          </div>
+
+          <!-- Split layout for Reservation Form -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Form Panel -->
+            <div class="lg:col-span-8 bg-white border border-[#e35d21]/5 p-6 md:p-8 rounded-2xl shadow-sm space-y-6">
+              <h3 class="text-base font-extrabold uppercase tracking-widest border-b border-orange-100 pb-3 font-mono text-[#e35d21] flex items-center gap-2">
+                <span>Book Your Table</span>
+              </h3>
+
+              <!-- Form -->
+              <form id="reservation-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Full Name *</label>
+                    <input 
+                      type="text" 
+                      id="res-form-name"
+                      required
+                      placeholder="e.g. Omara Okafor"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21]"
+                    />
+                  </div>
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Phone Number *</label>
+                    <input 
+                      type="tel" 
+                      id="res-form-phone"
+                      required
+                      placeholder="+234 000 000 0000"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21] font-mono"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div class="space-y-1 sm:col-span-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Email Address</label>
+                    <input 
+                      type="email" 
+                      id="res-form-email"
+                      placeholder="you@example.com"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21]"
+                    />
+                  </div>
+                  <div class="space-y-1 sm:col-span-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Preferred Date *</label>
+                    <input 
+                      type="date" 
+                      id="res-form-date"
+                      required
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21] font-mono"
+                    />
+                  </div>
+                  <div class="space-y-1 sm:col-span-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Select Guests *</label>
+                    <select 
+                      id="res-form-guests"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21]"
+                    >
+                      <option value="1">1 Person</option>
+                      <option value="2" selected>2 Persons</option>
+                      <option value="4">4 Persons</option>
+                      <option value="6">6 Persons</option>
+                      <option value="8">8 Persons</option>
+                      <option value="10+">10+ (Large Table)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Preferred Time Quick Selection -->
+                <div class="space-y-2 pt-2">
+                  <label class="text-[10px] font-mono text-amber-800 uppercase font-bold block">Preferred Time *</label>
+                  <div class="grid grid-cols-4 sm:grid-cols-8 gap-2" id="res-time-selectors-grid">
+                    <!-- Dynamic button pills injected by main.tsx -->
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                  <div class="space-y-2">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold block">Occasion</label>
+                    <div class="flex flex-wrap gap-1.5" id="res-occasion-selectors-container">
+                      <!-- Dynamic badges injected by main.tsx -->
+                    </div>
+                  </div>
+
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Special Requests</label>
+                    <textarea 
+                      rows="3"
+                      id="res-form-requests"
+                      placeholder="Any dietary requirements, table preferences, special setups for birthdays, etc."
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl p-3 text-xs outline-none focus:border-[#e35d21] resize-none"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div class="pt-2">
+                  <button
+                    type="submit"
+                    class="w-full bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-bold uppercase tracking-wider py-4 rounded-xl shadow transition duration-150 cursor-pointer text-center"
+                  >
+                    Confirm Reservation
+                  </button>
+                </div>
+              </form>
+
+              <!-- Success -->
+              <div id="reservation-success-box" class="hidden text-center py-16 space-y-4 bg-orange-50/20 rounded-xl">
+                <div class="w-16 h-16 bg-green-500/10 border border-green-500/20 text-green-500 rounded-full flex items-center justify-center mx-auto text-2xl animate-pulse">✓</div>
+                <h4 class="text-xl font-bold font-serif text-amber-950">Table Confirmed &amp; Held!</h4>
+                <p class="text-xs text-amber-950/60 max-w-sm mx-auto">We'll confirm with you via phone or WhatsApp 30 minutes prior to reservation. No deposit is required.</p>
+                <button id="reset-res-form-btn" class="text-xs font-bold text-[#e35d21] underline hover:text-[#c94d18]">Book another table</button>
+              </div>
+            </div>
+
+            <!-- Right Info Sidebar -->
+            <div class="lg:col-span-4 bg-[#1c110c] text-white p-6 rounded-2xl shadow border border-white/5 space-y-6">
+              <h4 class="text-sm font-bold uppercase tracking-widest border-l-2 border-orange-500 pl-2 text-white">
+                Need Help Booking?
+              </h4>
+              
+              <p class="text-xs text-amber-100/50 leading-relaxed font-sans">
+                Prefer to book instantly via phone? Or would you like to request customized details for a large private banquet? Call or message our manager directly!
+              </p>
+
+              <div class="space-y-4 text-xs font-mono">
+                <div class="flex items-center gap-3">
+                  <i data-lucide="phone" class="w-4 h-4 text-orange-400 shrink-0"></i>
+                  <div>
+                    <span class="block text-[10px] text-amber-100/40 uppercase">Direct Call Desk</span>
+                    <a href="tel:+2349018598225" class="hover:text-orange-400 text-white font-bold transition">
+                      +234 901 859 8225
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                  <i data-lucide="message-circle" class="w-4 h-4 text-green-400 shrink-0"></i>
+                  <div>
+                    <span class="block text-[10px] text-amber-100/40 uppercase">WhatsApp Help</span>
+                    <button id="res-sidebar-wa-btn" class="hover:text-green-400 text-white font-bold transition text-left cursor-pointer">
+                      Chat with our team
+                    </button>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                  <i data-lucide="clock" class="w-4 h-4 text-orange-400 shrink-0"></i>
+                  <div>
+                    <span class="block text-[10px] text-amber-100/40 uppercase">Opening Hours</span>
+                    <span class="text-white font-bold font-sans">Mon - Sun: 9AM - 10PM</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-white/5 text-center">
+                <button id="res-sidebar-wa-reserve-btn" class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-white text-xs font-bold py-3 rounded-xl transition cursor-pointer">
+                  Reserve on WhatsApp
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+
+      <!-- ==================================== -->
+      <!-- TAB 5: CONTACT PAGE                  -->
+      <!-- ==================================== -->
+      <section id="tab-contact-view" class="tab-view hidden">
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12 animate-fade-in">
+          
+          <div class="text-center space-y-2">
+            <span class="text-[10px] uppercase font-mono bg-[#e35d21]/10 text-[#e35d21] border border-[#e35d21]/25 px-2.5 py-0.5 rounded font-bold tracking-widest inline-block">
+              GET IN TOUCH
+            </span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-black text-[#1c110c]">
+              Contact Us
+            </h2>
+            <p class="text-xs sm:text-sm text-amber-900/60 max-w-sm mx-auto">
+              We'd love to hear from you.
+            </p>
+          </div>
+
+          <!-- Grid layout for Contact info and Message Form -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            
+            <!-- Left Side: Contact Information Cards -->
+            <div class="lg:col-span-5 space-y-6">
+              <h3 class="text-base font-extrabold uppercase tracking-widest border-b border-orange-100 pb-3 font-mono text-[#e35d21]">
+                Visit or Reach Us
+              </h3>
+
+              <div class="bg-white border border-[#e35d21]/5 p-6 rounded-2xl shadow-sm space-y-4">
+                <div class="space-y-4">
+                  
+                  <!-- Address -->
+                  <div class="flex items-start gap-3.5 text-xs text-amber-950">
+                    <i data-lucide="map-pin" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                    <div>
+                      <span class="block font-bold">Our Address</span>
+                      <span class="text-amber-950/60 font-sans leading-relaxed">
+                        GRA, Port Harcourt, Rivers State, Nigeria
+                      </span>
+                    </div>
+                  </div>
+
+                  <!-- Phone -->
+                  <div class="flex items-start gap-3.5 text-xs text-amber-950">
+                    <i data-lucide="phone" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                    <div>
+                      <span class="block font-bold">Phone Number</span>
+                      <a href="tel:+2349018598225" class="hover:text-orange-500 font-mono transition">
+                        +234 901 859 8225
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- WhatsApp -->
+                  <div class="flex items-start gap-3.5 text-xs text-amber-950">
+                    <i data-lucide="message-circle" class="w-5 h-5 text-green-500 shrink-0 mt-0.5"></i>
+                    <div>
+                      <span class="block font-bold">WhatsApp</span>
+                      <button id="contact-sidebar-wa-btn" class="hover:text-green-500 font-mono transition text-left cursor-pointer">
+                        +234 901 859 8225
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Opening Hours -->
+                  <div class="flex items-start gap-3.5 text-xs text-amber-950">
+                    <i data-lucide="clock" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                    <div>
+                      <span class="block font-bold">Opening Hours</span>
+                      <span class="text-amber-950/60 font-sans">
+                        Monday - Sunday: 9:00 AM - 10:00 PM
+                      </span>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Order Call Action Quick Banner -->
+              <div class="bg-[#1c110c] text-white p-6 rounded-2xl shadow-sm border border-white/5 space-y-4">
+                <h4 class="text-sm font-bold uppercase text-white">Quick Order on WhatsApp</h4>
+                <p class="text-xs text-amber-100/50 leading-relaxed font-sans">
+                  Skip the wait - tap below to send your order directly on WhatsApp for hot preparation and instant dispatch.
+                </p>
+                <button id="contact-sidebar-wa-order-btn" class="w-full bg-[#25D366] hover:bg-[#20ba5a] text-white text-xs font-bold py-3.5 rounded-xl transition cursor-pointer text-center">
+                  Order on WhatsApp
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Side: Message Submission Form -->
+            <div class="lg:col-span-7 bg-white border border-[#e35d21]/5 p-6 md:p-8 rounded-2xl shadow-sm space-y-6">
+              <h3 class="text-base font-extrabold uppercase tracking-widest border-b border-orange-100 pb-3 font-mono text-[#e35d21]">
+                Send Us a Message
+              </h3>
+
+              <!-- Message Form -->
+              <form id="contact-form" class="space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Full Name *</label>
+                    <input 
+                      type="text" 
+                      id="contact-form-name"
+                      required
+                      placeholder="e.g. Chioma Adeyemi"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21]"
+                    />
+                  </div>
+
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Email Address</label>
+                    <input 
+                      type="email" 
+                      id="contact-form-email"
+                      placeholder="you@example.com"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21]"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Phone Number</label>
+                    <input 
+                      type="tel" 
+                      id="contact-form-phone"
+                      placeholder="+234 000 000 0000"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21] font-mono"
+                    />
+                  </div>
+
+                  <div class="space-y-1">
+                    <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Subject</label>
+                    <select 
+                      id="contact-form-subject"
+                      class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl px-4 py-3 text-xs outline-none focus:border-[#e35d21] font-sans"
+                    >
+                      <option value="Inquiry">General Inquiry</option>
+                      <option value="Feedback">Patron Feedback</option>
+                      <option value="Catering query">Catering Information</option>
+                      <option value="Complaints">Service Complaint</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="space-y-1">
+                  <label class="text-[10px] font-mono text-amber-800 uppercase font-bold">Message *</label>
+                  <textarea 
+                    rows="4"
+                    id="contact-form-message"
+                    required
+                    placeholder="Type your message here..."
+                    class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-xl p-4 text-xs outline-none focus:border-[#e35d21] font-sans resize-none"
+                  ></textarea>
+                </div>
+
+                <div class="pt-2">
+                  <button
+                    type="submit"
+                    class="w-full bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-bold uppercase tracking-wider py-4 rounded-xl shadow transition duration-150 cursor-pointer text-center"
+                  >
+                    Send Message
+                  </button>
+                </div>
+              </form>
+
+              <!-- Success info -->
+              <div id="contact-success-box" class="hidden text-center py-16 space-y-4 bg-orange-50/20 rounded-xl">
+                <div class="w-16 h-16 bg-green-500/10 border border-green-500/20 text-green-500 rounded-full flex items-center justify-center mx-auto text-2xl animate-pulse">✓</div>
+                <h4 class="text-lg font-bold font-serif text-amber-950">Message Dispatched!</h4>
+                <p class="text-xs text-amber-950/60 max-w-sm mx-auto">We've received your query and will reply via email or phone call. Thank you for reaching out!</p>
+                <button id="reset-contact-form-btn" class="text-xs font-bold text-[#e35d21] underline hover:text-[#c94d18]">Send another message</button>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Map Component -->
+          <section class="space-y-4">
+            <div class="text-center">
+              <span class="text-[10px] font-mono tracking-widest text-[#e35d21] font-bold uppercase">FIND US</span>
+              <h3 class="text-lg font-serif font-black text-[#1c110c] mt-1">We're Located in GRA, Port Harcourt</h3>
+            </div>
+
+            <div class="h-96 rounded-3xl overflow-hidden border border-[#e35d21]/10 bg-white relative shadow-sm">
+              <iframe 
+                title="Genesis Restaurant Port Harcourt"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3975.6329432321453!2d6.9911961!3d4.832940299999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069cef9bf6bfd95%3A0xe54e6fae109d7df3!2sGenesis%20Restaurant!5e0!3m2!1sen!2sng!4v1700000000000!5m2!1sen!2sng"
+                class="w-full h-full border-0 grayscale opacity-85 animate-fade-in"
+                allowfullscreen="false" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </section>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="bg-[#140a05] text-amber-100 border-t border-orange-500/10 font-sans" id="genesis-footer">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          
+          <!-- Logo & About column -->
+          <div class="space-y-6">
+            <div class="flex items-center gap-3 cursor-pointer select-none" id="footer-logo">
+              <div class="flex items-center justify-center w-10 h-10 bg-red-600 rounded-full border border-orange-500/30 shadow-inner">
+                <span class="text-white font-serif font-black text-xl tracking-tighter">G</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="text-lg font-serif font-black tracking-widest text-white leading-none uppercase">
+                  Genesis
+                </h3>
+                <span class="text-[9px] font-mono tracking-widest uppercase text-orange-500 font-semibold mt-1">
+                  Restaurant
+                </span>
+              </div>
+            </div>
+            
+            <p class="text-xs text-amber-100/60 leading-relaxed font-sans max-w-sm">
+              Serving authentic Nigerian cuisine with love and passion in the heart of GRA, Port Harcourt.
+            </p>
+
+            <!-- Social channels -->
+            <div class="space-y-3 pt-2">
+              <span class="block text-[10px] font-mono tracking-widest uppercase text-orange-500 font-bold">Follow us</span>
+              <div class="flex items-center gap-4">
+                <a 
+                  href="https://instagram.com/genesisrestaurantph" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="flex items-center gap-2 text-xs text-amber-100/80 hover:text-orange-500 transition-colors duration-200"
+                  aria-label="Instagram"
+                >
+                  <i data-lucide="instagram" class="w-4.5 h-4.5 text-orange-500"></i>
+                  <span class="font-mono text-[11px]">@genesisrestaurantph</span>
+                </a>
+              </div>
+              <div class="flex items-center gap-4">
+                <a 
+                  href="https://facebook.com/genesisrestaurantph" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="flex items-center gap-2 text-xs text-amber-100/80 hover:text-orange-500 transition-colors duration-200"
+                  aria-label="Facebook"
+                >
+                  <i data-lucide="facebook" class="w-4.5 h-4.5 text-[#1877F2]"></i>
+                  <span class="font-sans text-[11px]">Genesis Restaurant PH</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="space-y-6">
+            <h4 class="text-xs font-mono font-bold uppercase tracking-widest text-orange-500 border-l-2 border-orange-500 pl-2">
+              Quick Links
+            </h4>
+            <ul class="space-y-3 text-xs text-amber-100/70 font-bold">
+              <li>
+                <button class="footer-nav-btn hover:text-orange-500 cursor-pointer transition text-left" data-tab="home">
+                  Home
+                </button>
+              </li>
+              <li>
+                <button class="footer-nav-btn hover:text-orange-500 cursor-pointer transition text-left" data-tab="menu">
+                  Menu
+                </button>
+              </li>
+              <li>
+                <button class="footer-nav-btn hover:text-orange-500 cursor-pointer transition text-left" data-tab="reservation">
+                  Reservation
+                </button>
+              </li>
+              <li>
+                <button class="footer-nav-btn hover:text-orange-500 cursor-pointer transition text-left" data-tab="catering">
+                  Catering &amp; Events
+                </button>
+              </li>
+              <li>
+                <button class="footer-nav-btn hover:text-orange-500 cursor-pointer transition text-left" data-tab="contact">
+                  Contact
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Our Menu Category Links Column -->
+          <div class="space-y-6">
+            <h4 class="text-xs font-mono font-bold uppercase tracking-widest text-orange-500 border-l-2 border-orange-500 pl-2">
+              Our Menu
+            </h4>
+            <ul class="space-y-3 text-xs text-amber-100/70 font-bold">
+              <li>
+                <button class="footer-menu-cat-btn hover:text-orange-500 cursor-pointer transition text-left" data-cat="Rice">
+                  Rice Dishes
+                </button>
+              </li>
+              <li>
+                <button class="footer-menu-cat-btn hover:text-orange-500 cursor-pointer transition text-left" data-cat="Chicken">
+                  Chicken Specials
+                </button>
+              </li>
+              <li>
+                <button class="footer-menu-cat-btn hover:text-orange-500 cursor-pointer transition text-left" data-cat="Snacks">
+                  Snacks
+                </button>
+              </li>
+              <li>
+                <button class="footer-menu-cat-btn hover:text-orange-500 cursor-pointer transition text-left" data-cat="Drinks">
+                  Drinks
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact details Column -->
+          <div class="space-y-6">
+            <h4 class="text-xs font-mono font-bold uppercase tracking-widest text-orange-500 border-l-2 border-orange-500 pl-2">
+              Contact Us
+            </h4>
+            <div class="space-y-4 text-xs text-amber-100/80">
+              <div class="flex items-start gap-3">
+                <i data-lucide="map-pin" class="w-4 h-4 text-orange-500 shrink-0 mt-0.5"></i>
+                <span class="leading-relaxed">GRA, Port Harcourt, Rivers State, Nigeria</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <i data-lucide="phone" class="w-4 h-4 text-orange-500 shrink-0"></i>
+                <a href="tel:+2349018598225" class="hover:text-orange-500 transition font-mono">
+                  +234 901 859 8225
+                </a>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <i data-lucide="message-circle" class="w-4 h-4 text-green-500 shrink-0"></i>
+                <button id="footer-wa-chat-btn" class="hover:text-green-400 transition font-bold text-left cursor-pointer">
+                  Chat on WhatsApp
+                </button>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <i data-lucide="clock" class="w-4 h-4 text-orange-500 shrink-0 mt-0.5"></i>
+                <div>
+                  <span class="block font-bold">Mon - Sun</span>
+                  <span class="text-[11px] text-amber-100/50">9:00 AM - 10:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Copy ribbon bar -->
+      <div class="bg-[#0e0704] py-6 border-t border-white/5 text-center text-xs text-amber-100/30">
+        <div class="max-w-7xl mx-auto px-4">
+          <p>© <span id="footer-year">2026</span> Genesis Restaurant. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- ==================================== -->
+    <!-- SHOPPING CART SLIDE OVER DRAWER      -->
+    <!-- ==================================== -->
+    <div id="cart-drawer-backdrop" class="fixed inset-0 z-50 bg-[#140a05]/60 backdrop-blur-sm hidden flex justify-end animate-fade-in">
+      <div id="cart-drawer-container" class="w-full max-w-md bg-white h-full flex flex-col justify-between shadow-2xl relative border-l border-[#e35d21]/15 font-sans transform translate-x-full transition-transform duration-300">
+        
+        <!-- Drawer Header -->
+        <div class="p-5 border-b border-orange-100 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <i data-lucide="shopping-bag" class="w-5 h-5 text-[#e35d21]"></i>
+            <h3 class="text-base font-extrabold text-[#1c110c] font-serif">Your Order Draft</h3>
+            <span id="cart-drawer-badge" class="bg-orange-50 text-[#e35d21] font-mono text-[10px] font-bold px-2 py-0.5 rounded-full border border-orange-200">
+              0 items
+            </span>
+          </div>
+          <button id="cart-drawer-close" class="p-1.5 rounded-full bg-[#faf6f2] hover:bg-orange-50 text-amber-950/60 hover:text-[#e35d21] transition cursor-pointer" aria-label="Close Cart">
+            <i data-lucide="x" class="w-4.5 h-4.5"></i>
+          </button>
+        </div>
+
+        <!-- Drawer Items Body -->
+        <div class="flex-grow overflow-y-auto p-5 space-y-4" id="cart-drawer-items-list">
+          <!-- Dynamically filled or shows empty draft template -->
+        </div>
+
+        <!-- Drawer Footer Checkout -->
+        <div id="cart-drawer-footer" class="p-5 border-t border-orange-100 bg-[#faf6f2] space-y-4 hidden">
+          <div class="flex items-center justify-between text-xs sm:text-sm font-bold text-[#1c110c]">
+            <span>Order Subtotal</span>
+            <span id="cart-drawer-total" class="font-mono text-base font-black text-red-950">₦0</span>
+          </div>
+          
+          <p class="text-[10px] text-amber-950/60 leading-snug">
+            * Note: We process all customer checkouts securely over WhatsApp. Delivery agents will coordinate with you.
+          </p>
+
+          <div class="grid grid-cols-2 gap-3 pt-1">
+            <button id="cart-clear-draft-btn" class="border border-[#e35d21]/20 hover:bg-orange-100 text-[#e35d21] text-xs font-bold py-3.5 rounded-full transition cursor-pointer text-center">
+              Clear Draft
+            </button>
+            <button id="cart-whatsapp-checkout-btn" class="bg-[#e35d21] hover:bg-[#c94d18] text-white text-xs font-bold py-3.5 rounded-full transition cursor-pointer text-center">
+              WhatsApp Checkout
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- ==================================== -->
+    <!-- FLOATING AI CATERING ASSISTANT       -->
+    <!-- ==================================== -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3 font-sans" id="ai-planner-widget">
+      
+      <!-- Floating Quick Action Button -->
+      <button id="ai-widget-toggle" class="w-14 h-14 bg-gradient-to-tr from-[#e35d21] to-red-600 text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition duration-150 relative cursor-pointer group" aria-label="Ask AI Assistant">
+        <i data-lucide="sparkles" class="w-6 h-6 text-white animate-pulse"></i>
+        <span class="absolute right-16 scale-0 group-hover:scale-100 bg-[#1c110c] text-white text-[10px] font-mono tracking-wider font-bold px-3 py-1.5 rounded-full shadow border border-[#e35d21]/20 whitespace-nowrap transition duration-200">
+          AI Catering Planner
+        </span>
+      </button>
+
+      <!-- Floating Chat Modal -->
+      <div id="ai-chat-modal" class="hidden w-[340px] sm:w-[380px] h-[480px] bg-white rounded-2xl shadow-2xl border border-[#e35d21]/15 flex flex-col justify-between overflow-hidden animate-fade-in">
+        
+        <!-- Header -->
+        <div class="bg-[#1c110c] text-white p-4 flex items-center justify-between border-b border-[#e35d21]/25">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-full bg-[#e35d21]/10 flex items-center justify-center border border-[#e35d21]/35">
+              <i data-lucide="sparkles" class="w-4.5 h-4.5 text-orange-400"></i>
+            </div>
+            <div>
+              <h4 class="text-xs font-serif font-bold text-white">Genesis AI Party Advisor</h4>
+              <span class="text-[9px] font-mono tracking-wide text-green-400">● Online Coordinator</span>
+            </div>
+          </div>
+          <button id="ai-chat-close" class="text-white/60 hover:text-white cursor-pointer">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+
+        <!-- Messages body -->
+        <div id="ai-chat-messages-body" class="flex-grow overflow-y-auto p-4 space-y-3 bg-[#faf6f2]/50">
+          <!-- Dynamically filled with chats -->
+        </div>
+
+        <!-- Input Footer -->
+        <form id="ai-chat-form" class="p-3 border-t border-orange-100 bg-white flex gap-2">
+          <input 
+            type="text"
+            id="ai-chat-input-text"
+            placeholder="Ask budget for 50 people..."
+            class="w-full bg-[#faf6f2] border border-[#e35d21]/10 rounded-full px-4 py-2 text-xs text-[#1c110c] outline-none focus:border-[#e35d21] transition"
+          />
+          <button 
+            type="submit"
+            class="w-8 h-8 rounded-full bg-[#e35d21] hover:bg-[#c94d18] text-white flex items-center justify-center transition shrink-0 cursor-pointer"
+          >
+            <i data-lucide="send" class="w-3.5 h-3.5 text-white"></i>
+          </button>
+        </form>
+
+      </div>
+
+    </div>
+
+    <!-- MAIN ROOT MOUNT SCRIPT FOR VITE compiling javascript -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

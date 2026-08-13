@@ -1,0 +1,6 @@
+{
+  "name": "Genesis Restaurant GRA",
+  "description": "A modern, mobile-friendly restaurant website for Genesis Restaurant located in GRA, Port Harcourt, featuring a delicious menu, catering services, and contact information with WhatsApp order support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
